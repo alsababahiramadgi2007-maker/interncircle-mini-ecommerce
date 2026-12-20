@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVA | Everyday Essentials</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="announcement-bar">
+        ✦ A little something for your everyday ✦ Free delivery on orders above ₹1,999
+    </div>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="#home" class="brand">
+                <span class="brand-symbol">N</span>
+                <span class="brand-name">NOVA<span class="brand-dot">.</span>
+                    <small>EVERYDAY ESSENTIALS</small>
+                </span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#products" class="nav-link">Shop</a>
+                <a href="#categories" class="nav-link">Categories</a>
+                <a href="#footer" class="nav-link">About</a>
+            </nav>
+
+            <div class="header-actions">
+                <form class="search-box" id="search-form">
+                    <span class="search-icon">⌕</span>
+                    <input type="search" id="search-input" placeholder="Search products...">
+                    <button type="submit">Search</button>
+                </form>
+
+                <button class="icon-button wishlist-button" type="button" aria-label="Wishlist">♡</button>
+
+                <button class="cart-trigger" id="cart-trigger" type="button">
+                    Bag <span class="cart-count" id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section" id="home">
+            <div class="hero-content">
+                <div class="hero-eyebrow">
+                    <span class="eyebrow-dot"></span>
+                    THE NOVA COLLECTION
+                </div>
+
+                <h1>Find Your<br>Everyday<br>Favourite<span>.</span></h1>
+
+                <p>
+                    Thoughtfully selected essentials, timeless styles and
+                    little things that make every day special.
+                </p>
+
+                <a href="#products" class="primary-button hero-button">
+                    Explore Collection <span>→</span>
+                </a>
+
+                <div class="hero-note">
+                    <span>✦</span> Curated with care. Made for you.
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-circle hero-circle-one"></div>
+                <div class="hero-circle hero-circle-two"></div>
+
+                <div class="hero-product-image">
+                    <img
+                        src="https://images.squarespace-cdn.com/content/v1/61523d0543d614310b907e60/79f6b784-9799-4a46-b5cd-55449db449c5/Kayla%2BCraig.jpg"
+                        alt="Studio Wireless Headphones"
+                    >
+                </div>
+
+                <div class="hero-floating-card">
+                    <span class="floating-star">✦</span>
+                    <div>
+                        <strong>OUR PICK</strong>
+                        <small>Studio Wireless Headphones</small>
+                    </div>
+                </div>
+
+                <div class="hero-decoration">NOVA EDITION</div>
+            </div>
+        </section>
+
+        <section class="benefits-bar">
+            <div class="benefit-item">
+                <span class="benefit-icon">✧</span>
+                <div>
+                    <strong>Curated Finds</strong>
+                    <small>Thoughtful everyday picks</small>
+                </div>
+            </div>
+
+            <div class="benefit-item">
+                <span class="benefit-icon">♡</span>
+                <div>
+                    <strong>Quality First</strong>
+                    <small>Made to be loved</small>
+                </div>
+            </div>
+
+            <div class="benefit-item">
+                <span class="benefit-icon">↗</span>
+                <div>
+                    <strong>Easy Shopping</strong>
+                    <small>A smooth experience</small>
+                </div>
+            </div>
+
+            <div class="benefit-item">
+                <span class="benefit-icon">✓</span>
+                <div>
+                    <strong>Free Delivery</strong>
+                    <small>On orders above ₹1,999</small>
+                </div>
+            </div>
+        </section>
+
+        <section class="catalog-section" id="categories">
+            <div class="section-heading">
+                <div>
+                    <span class="section-eyebrow">EXPLORE YOUR STYLE</span>
+                    <h2>Shop by <span>Category</span></h2>
+                </div>
+                <p>A little something for every part of your life.</p>
+            </div>
+
+            <div class="category-list" id="category-list">
+                <button class="category-chip active" data-category="All">All Products</button>
+                <button class="category-chip" data-category="Electronics">Electronics</button>
+                <button class="category-chip" data-category="Fashion">Fashion</button>
+                <button class="category-chip" data-category="Accessories">Accessories</button>
+                <button class="category-chip" data-category="Beauty">Beauty</button>
+                <button class="category-chip" data-category="Home">Home</button>
+            </div>
+        </section>
+
+        <section class="shopping-layout" id="products">
+            <div class="product-area">
+                <div class="catalog-toolbar">
+                    <div>
+                        <span class="section-eyebrow">THE NOVA EDIT</span>
+                        <h2>Our Favourite <span>Finds</span></h2>
+                        <p class="results-count" id="results-count">Showing products</p>
+                    </div>
+
+                    <label class="sort-control">
+                        Sort by
+                        <select id="sort-select">
+                            <option value="featured">Featured</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="name">Name: A to Z</option>
+                        </select>
+                    </label>
+                </div>
+
+                <div class="products-grid" id="products-grid"></div>
+
+                <div class="no-products" id="no-products" hidden>
+                    <span>⌕</span>
+                    <h3>No products found</h3>
+                    <p>Try another search or category.</p>
+                    <button class="text-button" id="reset-filters" type="button">
+                        View all products
+                    </button>
+                </div>
+            </div>
+
+            <aside class="cart-panel" id="shopping-cart">
+                <div class="cart-panel-heading">
+                    <h2>Your <span>Bag</span></h2>
+                    <span class="cart-heading-count" id="cart-heading-count">0 items</span>
+                </div>
+
+                <div class="cart-empty" id="cart-empty">
+                    <div class="empty-cart-icon">♡</div>
+                    <h3>Your bag is waiting</h3>
+                    <p>Add something lovely to get started.</p>
+                    <a href="#products" class="continue-shopping">Continue Shopping →</a>
+                </div>
+
+                <div class="cart-items" id="cart-items"></div>
+
+                <div class="cart-summary" id="cart-summary" hidden>
+                    <div class="cart-total-row">
+                        <span>Subtotal</span>
+                        <strong id="cart-subtotal">₹0</strong>
+                    </div>
+
+                    <div class="cart-total-row">
+                        <span>Delivery</span>
+                        <strong id="cart-delivery">₹0</strong>
+                    </div>
+
+                    <p class="delivery-note" id="delivery-note">
+                        Free delivery on orders above ₹1,999.
+                    </p>
+
+                    <div class="cart-total-row grand-total">
+                        <span>Total</span>
+                        <strong id="cart-total">₹0</strong>
+                    </div>
+
+                    <button class="primary-button checkout-button" id="checkout-button" type="button">
+                        Preview Checkout →
+                    </button>
+                    <small class="demo-note">Demo checkout · No real payment</small>
+                </div>
+            </aside>
+        </section>
+
+        <section class="promo-banner">
+            <div>
+                <span class="section-eyebrow">A LITTLE MORE TO LOVE</span>
+                <h2>Good finds. Better everyday moments.</h2>
+                <p>Discover pieces worth bringing home.</p>
+                <a href="#products" class="primary-button">Shop Now →</a>
+            </div>
+            <span class="promo-decoration">N.</span>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="footer">
+        <div class="footer-inner">
+            <div>
+                <a href="#home" class="brand">
+                    <span class="brand-symbol">N</span>
+                    <span class="brand-name">NOVA<span class="brand-dot">.</span></span>
+                </a>
+                <p>Everyday essentials, thoughtfully chosen.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="#home">Home</a>
+                <a href="#products">Shop</a>
+                <a href="#categories">Categories</a>
+            </div>
+
+            <div class="footer-newsletter">
+                <h3>Stay in the loop</h3>
+                <p>Get updates about our latest finds.</p>
+                <form id="newsletter-form">
+                    <input type="email" id="newsletter-email" placeholder="Your email address" required>
+                    <button type="submit">Join →</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 NOVA. All rights reserved.</span>
+            <span>Made with care ✦</span>
+        </div>
+    </footer>
+
+    <dialog id="checkout-dialog" class="checkout-dialog">
+        <div class="checkout-content">
+            <button class="dialog-close" id="close-checkout" type="button" aria-label="Close">×</button>
+
+            <span class="section-eyebrow">ORDER SUMMARY</span>
+            <h2>Your Checkout Preview</h2>
+            <p>This is a demonstration checkout. No payment will be collected.</p>
+
+            <div class="checkout-items" id="checkout-items"></div>
+
+            <div class="checkout-totals">
+                <div><span>Subtotal</span><strong id="checkout-subtotal">₹0</strong></div>
+                <div><span>Delivery</span><strong id="checkout-delivery">₹0</strong></div>
+                <div class="grand-total"><span>Total</span><strong id="checkout-total">₹0</strong></div>
+            </div>
+
+            <button class="primary-button" id="continue-shopping" type="button">
+                Continue Shopping →
+            </button>
+        </div>
+    </dialog>
+
+    <div class="toast-message" id="toast-message" role="status"></div>
+
+</body>
+</html>
